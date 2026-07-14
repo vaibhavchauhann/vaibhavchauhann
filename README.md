@@ -1,16 +1,84 @@
-## Hi there 👋
+# Hi 👋, I'm Vaibhav Chauhan
 
-<!--
-**vaibhavchauhann/vaibhavchauhann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer | Java | Spring Boot | React | MySQL
 
-Here are some ideas to get you started:
+I enjoy building scalable web applications and solving DSA problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+Languages
+- Java
+- JavaScript
+- SQL
+- HTML/CSS
+
+Frontend
+- React
+- Bootstrap
+
+Backend
+- Spring Boot
+- REST APIs
+- JWT Authentication
+
+Database
+- MySQL
+- MongoDB
+
+Tools
+- Git
+- Docker
+- Postman
+- AWS
+
+## Featured Projects
+
+### DevBoard
+Developer productivity SaaS
+
+- Sprint management
+- Daily standups
+- JWT Authentication
+- Kanban Board
+- WebSocket notifications
+
+Tech:
+React • Spring Boot • MySQL
+
+---
+
+### Hospital Management System
+
+- Clean Architecture
+- Entity Framework Core
+- SQL Server
+- Role Based Authentication
+
+Tech:
+C# • .NET 8
+
+---
+
+### DevOps Data Pipeline
+
+- Docker
+- Jenkins
+- AWS S3
+- MongoDB
+
+Tech:
+Python
+
+## Coding Profiles
+
+LeetCode:
+(link)
+
+Codeforces:
+(link)
+
+LinkedIn:
+(link)
+
+Portfolio:
+(link)
